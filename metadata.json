@@ -1,0 +1,7 @@
+{
+  "name": "VisionSnip",
+  "description": "A powerful screen capture and annotation tool with built-in OCR capabilities.",
+  "requestFramePermissions": [
+    "display-capture"
+  ]
+}

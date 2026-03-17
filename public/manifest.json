@@ -1,0 +1,17 @@
+{
+  "name": "VisionSnip Desktop",
+  "short_name": "VisionSnip",
+  "description": "Professional screen capture and OCR tool.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f12",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1042/1042339.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
